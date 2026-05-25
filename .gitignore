@@ -1,0 +1,45 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# stm32-devtools specific
+*.elf
+*.hex
+*.bin
+*.o
+*.d
+*.map
+
+# Config with potential secrets
+.env
+*.local.yaml
+
+# Test artifacts
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Runtime artifacts
+.stm32-config.yaml
+.stm32-profile.yaml
+.stm32-resources.json
